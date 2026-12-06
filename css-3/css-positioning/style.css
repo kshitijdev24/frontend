@@ -1,0 +1,65 @@
+.parent{
+    border:2px solid black;
+    display:flex;
+    width:fit-content;
+
+}
+.child1{
+    border:2px solid red;
+    width:200px;
+    height:200px;
+    background-color:lightsalmon;
+}
+#static-special{
+    top:100px
+}
+
+.child2{
+    border:2px solid blue;
+    width:200px;
+    height:200px;
+    background-color:rgb(131, 122, 255); 
+}
+#relative-special{
+    position:relative;
+    bottom:100px;
+    left:100px;
+}
+
+.child3{
+    border:2px solid green;
+    width:200px;
+    height:200px;
+    background-color:rgb(28, 194, 42); 
+}
+
+#fixed-special{
+    position:fixed;
+    top:20px;
+    right:20px;
+}
+
+.child4{
+    border:2px solid rgb(213, 222, 59);
+    width:200px;
+    height:200px;
+    background-color:rgb(246, 255, 0); 
+}
+
+#absolute-special{
+    position:absolute;
+    top:20px;
+    left:200px;
+}
+
+.child5{
+    border:2px solid rgb(68, 2, 2);
+    width:200px;
+    height:200px;
+    background-color:rgb(222, 95, 95); 
+}
+
+#sticky-special{
+    position:sticky;
+    top:150px;
+}

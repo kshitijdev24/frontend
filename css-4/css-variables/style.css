@@ -1,0 +1,37 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+:root{
+    --my-border:2px solid black;
+    --my-orange:orange;
+}
+.footer{
+    --footer-bg-color:lightgreen;
+}
+#heading{
+    border:var(--my-border);
+    height:10vh;
+    background-color:var(--my-orange);
+}
+#parent{
+   display:flex;
+   height:80vh;
+}
+
+#main{
+    width:70vw;
+    border:var(--my-border);
+    background-color:lightpink
+}
+#ad{
+    width:30vw;
+    border:var(--my-border);
+    background-color:lightskyblue;
+}
+
+#footer{
+    height:20vh;
+    background-color:var(--footer-bg-color);
+}

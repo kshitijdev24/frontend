@@ -1,0 +1,47 @@
+#outer{
+    height:500px;
+    width:500px;
+    background-color:red;
+}
+
+#mid{
+    background-color:chartreuse;
+    height:50%;
+    width:50%;
+}
+
+#inner{
+    background-color:blue;
+    height:50%;
+    width:50%;
+}
+
+/* relative font-size demo 'rem' */
+#one{
+   font-size:10px;
+}
+
+#two{
+    font-size:2em;
+}
+
+#three{
+    font-size:2em;
+}
+
+.box{
+    border:1px solid black;
+    height:200px;
+    width:200px;
+    display:inline-block;
+}
+
+main{
+    border: 2px black solid;
+    display:flex;
+    height:500px;
+    
+    justify-content:space-between;
+    align-items:center;
+
+}

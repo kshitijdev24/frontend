@@ -1,0 +1,9 @@
+.child{
+    border:2px solid red;
+}
+#grid{
+    display:grid;
+    grid-template-columns: repeat(5,2fr);
+    height:50vh;
+    gap:10px;
+}
