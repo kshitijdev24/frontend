@@ -1,0 +1,54 @@
+#box{
+    height:200px;
+    width:200px;
+    border:1px solid black;
+    /* animation-name:changeColor; */
+    position:relative;
+    animation-name:moveBox;
+    animation-duration:5s;
+    animation-iteration-count:infinite;
+    animation-delay:2s;
+    animation-direction:alternate;
+}
+
+@keyframes changeColor{
+    from{
+        background-color:blue;
+    }
+    to{
+        background-color:red;
+        /* transform:scale(0.5); */
+        /* transform:rotate(90deg); */
+        /* transform:translateX(500px); */
+        transform:scale(0.5) rotate(90deg) translateX(500px);
+
+    }
+}
+
+@keyframes moveBox{
+  0%{
+    background-color:red;
+    top:0px;
+    left:0px;
+  }
+  25%{
+    background-color:yellow;
+    top:0px;
+    left:500px;
+  }
+  50%{
+    background-color:blue;
+    top:500px;
+    left:500px;
+  }
+  75%{
+    background-color:green;
+    left:0px;
+    top:500px;
+  }
+  100%{
+        background-color:red;
+    top:0px;
+    left:0px;
+  }
+}
