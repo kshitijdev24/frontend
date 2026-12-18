@@ -6,6 +6,18 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <h1>Events</h1>
+
+    <button onclick="btnClickHandler()">Click Me</button>
+    <div id="box"></div>
+
+    <script>
+        function btnClickHandler(){
+           const box=document.getElementById('box');
+           const arr=document.getElementsByTagName('body');
+           arr[0].style.backgroundColor='yellow'
+           box.innerText='ligth mode on'
+        }
+    </script>
 </body>
 </html>

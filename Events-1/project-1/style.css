@@ -1,0 +1,8 @@
+nav{
+    padding: 2px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid grey;
+    background-color: aqua;
+}
