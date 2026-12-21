@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #parent {
+        background-color: red;
+        height: 500px;
+        width: 500px;
+        border: 2px solid black;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+      }
+      #middle {
+        background-color: rgb(255, 230, 0);
+        height: 300px;
+        width: 300px;
+        border: 2px solid black;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+      }
+      #child {
+        background-color: rgb(0, 38, 255);
+        height: 100px;
+        width: 100px;
+        border: 2px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Event Life Cycle</h1>
+
+    <div id="parent">
+      <div id="middle">
+        <div id="child"></div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
