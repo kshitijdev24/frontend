@@ -1,0 +1,104 @@
+:root {
+    /* color-scheme: dark; */
+    font-family: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+button {
+    font: inherit;
+}
+
+.page-shell {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+
+.calculator {
+    width: min(420px, 100%);
+    padding: 24px;
+    border-radius: 24px;
+    background: #050505;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+
+.display {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 20px 10px;
+}
+
+.expression {
+    color: #757575;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.result {
+    max-width: 100%;
+    overflow: hidden;
+    color: #fff;
+    font-size: 58px;
+    font-weight: 400;
+    letter-spacing: -3px;
+    line-height: 1;
+    text-overflow: ellipsis;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.key {
+    height: 82px;
+    border: 0;
+    border-radius: 50%;
+    background: #2b2b2d;
+    color: #f8f8f8;
+    font-size: 26px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 120ms ease, filter 120ms ease;
+}
+
+.key:hover {
+    filter: brightness(1.16);
+}
+
+.key:active {
+    transform: scale(0.94);
+}
+
+.utility {
+    background: #a8a8a8;
+    color: #090909;
+}
+
+.operator {
+    background: #ff9f0a;
+    color: #fff;
+    font-size: 30px;
+}
+
+.equals {
+    background: #ff9f0a;
+    color: #fff;
+}
+
+.backspace {
+    font-size: 24px;
+}

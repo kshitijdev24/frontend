@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <section class="calculator" aria-label="Simple calculator">
+            <div class="display" aria-label="Calculator display">
+                <span id="expression" class="expression"></span>
+                <output id="result" class="result"></output>
+            </div>
+
+            <div id="keypad" class="keypad" aria-label="Calculator keypad">
+                <button class="clr key utility" type="button">AC</button>
+                <!-- The exponent button needs the "op" class so the shared click handler processes it. -->
+                <button class="op key utility" type="button">**</button>
+                <button class=" op key utility" type="button">%</button>
+                <button class=" op key operator" type="button">/</button>
+
+                <button class=" num key" type="button">7</button>
+                <button class=" num key" type="button">8</button>
+                <button class=" num key" type="button">9</button>
+                <button class="op key operator" type="button">×</button>
+
+                <button class=" num key" type="button">4</button>
+                <button class=" num key" type="button">5</button>
+                <button class=" num key" type="button">6</button>
+                <button class="op key operator" type="button">−</button>
+
+                <button class=" num key" type="button">1</button>
+                <button class=" num key" type="button">2</button>
+                <button class=" num key" type="button">3</button>
+                <button class="op key operator" type="button">+</button>
+
+                <button class="clr key backspace" type="button" aria-label="Backspace">⌫</button>
+                <button class="num key" type="button">0</button>
+                <button class="deci key" type="button">.</button>
+                <button class="op key equals" type="button">=</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="./app.js"></script>
+</body>
+</html>
