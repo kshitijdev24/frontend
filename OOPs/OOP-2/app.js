@@ -17,11 +17,20 @@ class User{
     // name = "Admin";
     // age = 24;
     // city = "Noida";
-
+    country='India'
     constructor(n,age,ct){
         this.name = n;
         this.age = age;
         this.city=ct
+    }
+
+    sayHello() {
+        console.log("Hello user!!")
+    }
+
+    introduce() {
+        this.sayHello()
+        console.log(`My name is ${this.name} and I live in ${this.country}`)
     }
 }
 
@@ -30,3 +39,6 @@ console.log(u1)
 
 const u2 = new User("kj", 24, "noida")
 console.log(u2)
+
+u2.introduce()
+u2.sayHello()
